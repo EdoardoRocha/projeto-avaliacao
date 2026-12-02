@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/professores/layout,_N_T_/professores/page,_N_T_/professores"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/831ed8c26669ae62500a732a818cf64afc017d71e67d296718cf3d57fb25b5d0/$/professores",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/professores/page"
+    },
+    "isFallback": false
+  }
+}

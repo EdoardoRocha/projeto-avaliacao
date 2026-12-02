@@ -1,0 +1,51 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-9d795f9e26b86992.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-e937da7ebb9b5c94.js",
+      "static/chunks/app/_not-found/page-e1d6a72df55b5a3b.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-9d795f9e26b86992.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-e937da7ebb9b5c94.js",
+      "static/css/0fd13110bf777958.css",
+      "static/chunks/app/layout-a3e6f8bf92d7ee89.js"
+    ],
+    "/alunos/page": [
+      "static/chunks/webpack-9d795f9e26b86992.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-e937da7ebb9b5c94.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/alunos/page-6872543e59e86fb3.js"
+    ],
+    "/cursos/page": [
+      "static/chunks/webpack-9d795f9e26b86992.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-e937da7ebb9b5c94.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/cursos/page-015eb70fcdfc6701.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-9d795f9e26b86992.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-e937da7ebb9b5c94.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/page-fb7d8ba2199edffe.js"
+    ],
+    "/professores/page": [
+      "static/chunks/webpack-9d795f9e26b86992.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-e937da7ebb9b5c94.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/professores/page-6572aa0d9be1d175.js"
+    ]
+  }
+}

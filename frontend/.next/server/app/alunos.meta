@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/alunos/layout,_N_T_/alunos/page,_N_T_/alunos"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/f03f7f830e37e8468d178ff67a4707eef6e3c823120da3b444321206fa16e195/$/alunos",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/alunos/page"
+    },
+    "isFallback": false
+  }
+}
